@@ -18,12 +18,9 @@ import base64
 from SONALI import LOGGER
 from SONALI.utils.database import is_on_off
 from SONALI.utils.formatters import time_to_seconds
-from os import getenv
+from config import YT_API_KEY, YTPROXY_URL as YTPROXY
 
 logger = LOGGER(__name__)
-
-YTPROXY = getenv("YTPROXY", 'https://tgapi.xbitcode.com')
-YT_API_KEY = getenv("YT_API_KEY" , 'xbit_0000452964319824676933') 
 
 def cookie_txt_file():
     try:
